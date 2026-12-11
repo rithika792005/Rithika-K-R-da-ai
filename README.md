@@ -1,3 +1,4 @@
+
 # <Your Name> - PCGAI Data & GenAI Portfolio
 
 Daily work, module projects and capstone from the PCGAI program.
@@ -14,3 +15,4 @@ Daily work, module projects and capstone from the PCGAI program.
 | Capstone | | |
 
 Progress log: [daily-log.md](daily-log.md)
+
